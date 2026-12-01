@@ -1,4 +1,4 @@
-     """Medellín Housing Lab: inferencia únicamente, sin reentrenamiento."""
+"""Medellín Housing Lab: inferencia únicamente, sin reentrenamiento."""
 from html import escape
 from pathlib import Path
 
